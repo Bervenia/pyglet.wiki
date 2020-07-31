@@ -1,8 +1,9 @@
 ![logo_large.png](https://bitbucket.org/repo/aejyXX/images/3385888514-logo_large.png)
 
-**pyglet:** a cross-platform windowing and multimedia library for Python.
+**Pyglet:** a cross-platform windowing and multimedia library for Python.
 
-[home](Home) | [download](Download) | [documentation](Documentation) | [contribute](Contribute)
+[Home](Home) | [Read the Docs](https://pyglet.readthedocs.io/en/latest/) | [Roadmap](Roadmap) | [Contribute](Contribute) | [Discord](https://discord.gg/QXyegWe)
+
 
 # roadmap
 
