@@ -54,5 +54,8 @@ This will enter Pyglet’s default event loop, and let *Pyglet* respond to appli
 If you are coming from another library or just starting out, *Pyglet* offers a powerful library for developing games and other visually-rich applications on Windows, Mac OS X and Linux.
 
 
+# contact
 
-Please join us on the [mailing list](http://groups.google.com/group/pyglet-users), drop by our [Discord](https://discord.gg/QXyegWe) channel, and [download](Download) the SDK today!
+pyglet is developed by many individual volunteers, and there is no central point of contact. If you have a question about developing with pyglet, or you wish to contribute, please join the [mailing list](http://groups.google.com/group/pyglet-users) or the [Discord channel](https://discord.gg/QXyegWe), and [download](Download) the SDK today!.
+
+For legal issues, please contact [Alex Holkner](mailto:Alex.Holkner@gmail.com).
