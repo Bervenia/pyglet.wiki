@@ -8,7 +8,7 @@
 # pyglet 2.0 #
 Branch: *shaders*
 
-This is a big release. The core of pyglet has until now been based on the fixed function OpenGL pipeline. In this release, the internals have been upgraded to modern OpenGL. This includes support for custom Shaders, with pyglet containing it's own default Shaders. The API remains largely unchanged, with only minor changes to the `pyglet.graphics` module. If you are not using OpenGL directly in your app/game, then this new release should be a drop in upgrade. If you *are* using OpenGL directly, then you will need to adapt those parts to modern OpenGL. 
+This is a big release. The core of Pyglet has until now been based on the fixed function OpenGL pipeline. In this release, the internals have been upgraded to modern OpenGL. This includes support for custom Shaders, with Pyglet containing it's own default Shaders. The API remains largely unchanged, with only minor changes to the `pyglet.graphics` module. If you are not using OpenGL directly in your app/game, then this new release should be a drop in upgrade. If you *are* using OpenGL directly, then you will need to adapt those parts to modern OpenGL. 
 
 * Drop python 2.x support, including removal of `future` module usage [**Done**]
 * Add new `shader` module with Shader and ShaderProgram classes [**Done**]
