@@ -1,3 +1,10 @@
+![logo_large.png](https://bitbucket.org/repo/aejyXX/images/3385888514-logo_large.png)
+
+**Pyglet:** a cross-platform windowing and multimedia library for Python.
+
+[Home](Home) | [Read the Docs](https://pyglet.readthedocs.io/en/latest/) | [Roadmap](Roadmap) | [Contribute](Contribute) | [Discord](https://discord.gg/QXyegWe)
+
+
 # pyglet 2.0 #
 Branch: *shaders*
 
