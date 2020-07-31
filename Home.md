@@ -4,7 +4,8 @@
 
 [Home](Home) | [Read the Docs](Documentation) | [Roadmap](Roadmap) | [Contribute](Contribute) | [Discord](https://discord.gg/QXyegWe)
 
-[test](examples)
+[test](https://github.com/Bervenia/pyglet/tree/master/examples)
+
 *Pyglet* is a cross-platform windowing and multimedia library for Python, intended for developing games and other visually rich applications. It supports windowing, user interface event handling, Joysticks, OpenGL graphics, loading images and videos, and playing sounds and music. *Pyglet* works on Windows, OS X and Linux.
 
 ### Key Features:
