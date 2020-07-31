@@ -2,7 +2,7 @@
 
 **pyglet:** a cross-platform windowing and multimedia library for Python.
 
-[home](Home) | [documentation](Documentation) | [contribute](Contribute)
+[Home](Home) | [Documentation](Documentation) | [Contribute](Contribute) | [Discord](https://discord.gg/QXyegWe)
 
 *pyglet* is a cross-platform windowing and multimedia library for Python, intended for developing games and other visually rich applications. It supports windowing, user interface event handling, Joysticks, OpenGL graphics, loading images and videos, and playing sounds and music. *pyglet* works on Windows, OS X and Linux.
 
