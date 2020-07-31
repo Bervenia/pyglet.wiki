@@ -19,7 +19,7 @@ This is a big release. The core of Pyglet has until now been based on the fixed 
 * New GameController API, for automatic mapping and consistent internal layout [**Done**]
 
 
-# future #
+# Future #
 Branch: *default*
 
 Some additional features that will appear in a future release.
