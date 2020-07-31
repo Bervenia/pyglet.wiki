@@ -1,12 +1,3 @@
-# pyglet 1.4 #
-Branch: *default*
-
-This release adds external FFMpeg support for playing back compressed audio and video formats. This replaces AVbin, which is currently unmaintained. FFMpeg support is still experimental, but should be usable.  The 1.4 branch will be the last one supporting legacy OpenGL (2.0), and Python 2. 
-
-* Remove Carbon support [**Done**]
-* Merge Dan Gillet's FFMpeg work (https://bitbucket.org/dangillet/pyglet/branch/ffmpeg) [**Done**] 
-* Revise minimum supported platform versions [**Done**]
-
 # pyglet 2.0 #
 Branch: *shaders*
 
