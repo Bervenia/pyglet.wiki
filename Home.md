@@ -8,7 +8,7 @@
 
 *Pyglet* is a cross-platform windowing and multimedia library for Python, intended for developing games and other visually rich applications. It supports windowing, user interface event handling, Joysticks, OpenGL graphics, loading images and videos, and playing sounds and music. *Pyglet* works on Windows, OS X and Linux.
 
-### Key Features:
+## Key Features:
 
 * **No external dependencies or installation requirements.** For most application and game requirements, *Pyglet* needs nothing else besides Python, simplifying distribution and installation. It's easy to package your project with freezers such as PyInstaller. 
 * **Take advantage of multiple windows and multi-monitor desktops.** *Pyglet* allows you to use multiple platform-native windows, and is fully aware of multi-monitor setups for use with fullscreen games.
@@ -16,7 +16,7 @@
 * **Pyglet is written entirely in pure Python**, and makes use of the *ctypes* module to interface with system libraries. You can modify the codebase or make a contribution without any second language compilation steps or compiler setup. Despite being pure Python, *Pyglet* has excellent performance thanks to advanced batching for drawing thousands of sprites or animations.
 * **Pyglet is provided under the BSD open-source license**, allowing you to use it for both commercial and other open-source projects with very little restriction.
 
-### First Steps:
+## First Steps:
 
 Getting started with a new library or framework can be daunting, so for those of you new to *Pyglet* we'll start by creating a simple window with text. The complete code for this and many other *Pyglet* examples can be found [here](https://github.com/pyglet/pyglet/tree/master/examples).
 
@@ -54,7 +54,7 @@ This will enter Pyglet’s default event loop, and let *Pyglet* respond to appli
 If you are coming from another library or just starting out, *Pyglet* offers a powerful library for developing games and other visually-rich applications on Windows, Mac OS X and Linux.
 
 
-# Contact
+## Contact
 
 *Pyglet* is developed by many individual volunteers, and there is no central point of contact. If you have a question about developing with *Pyglet*, or you wish to contribute, please join the [mailing list](http://groups.google.com/group/pyglet-users) or the [Discord channel](https://discord.gg/QXyegWe), and [download](Download) the SDK today!
 
