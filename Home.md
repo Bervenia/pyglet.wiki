@@ -56,6 +56,6 @@ If you are coming from another library or just starting out, *Pyglet* offers a p
 
 # Contact
 
-*Pyglet* is developed by many individual volunteers, and there is no central point of contact. If you have a question about developing with *Pyglet*, or you wish to contribute, please join the [mailing list](http://groups.google.com/group/pyglet-users) or the [Discord channel](https://discord.gg/QXyegWe), and [download](Download) the SDK today!.
+*Pyglet* is developed by many individual volunteers, and there is no central point of contact. If you have a question about developing with *Pyglet*, or you wish to contribute, please join the [mailing list](http://groups.google.com/group/pyglet-users) or the [Discord channel](https://discord.gg/QXyegWe), and [download](Download) the SDK today!
 
 For legal issues, please contact [Alex Holkner](mailto:Alex.Holkner@gmail.com).
